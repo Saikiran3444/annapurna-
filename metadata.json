@@ -1,0 +1,10 @@
+{
+  "name": "Annapurna Organic Foods",
+  "description": "A fresh, trusted, and local organic grocery store with direct farmer sourcing, custom monthly subscription packs, live delivery tracking, WhatsApp ordering, and a bilingual experience in Telugu and English. Features an AI-powered smart recipe assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
